@@ -563,7 +563,7 @@
             "description": "",
             "id": 5,
             "links": [],
-            "title": "New panel",
+            "title": "Backend Logs",
             "vizConfig": {
               "group": "logs",
               "kind": "VizConfig",
