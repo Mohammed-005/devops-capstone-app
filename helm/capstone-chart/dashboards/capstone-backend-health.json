@@ -180,7 +180,7 @@
                         "spec": {
                           "editorMode": "code",
                           "expr": "histogram_quantile(0.95, sum by(le) (rate(flask_http_request_duration_seconds_bucket{namespace=\"default\"}[5m])))",
-                          "legendFormat": "{{p95 latency}}",
+                          "legendFormat": "p95",
                           "range": true
                         },
                         "version": "v0"

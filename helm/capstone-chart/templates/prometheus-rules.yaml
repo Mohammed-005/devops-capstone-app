@@ -4,7 +4,7 @@ metadata:
   name: capstone-backend-alerts
   namespace: default
   labels:
-    release: kube-prom-stack
+    release: kube-prometheus-stack
 spec:
   groups:
     - name: capstone-backend.rules
