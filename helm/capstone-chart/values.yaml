@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: 337405469571.dkr.ecr.ap-southeast-2.amazonaws.com/devops-capstone-app
-  tag: "69aed30b9685a08202af86f0e1d6acb663dda805"
+  tag: "dcedd4007445e39043b40cbe6b42d0e2d9b774aa"
   pullPolicy: IfNotPresent
 
 imagePullSecrets:
